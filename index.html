@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MICA — Miatonia's Finest Automobiles & Racing</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+  <div class="bg-speedlines"></div>
+  <div class="bg-particles" id="bgParticles"></div>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <img src="logo.png" alt="MICA" class="nav-logo-img">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#models">Models</a></li>
+        <li><a href="#racing">Racing</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-logo">
+        <img src="logo.png" alt="MICA" class="hero-logo-img">
+      </div>
+      <h1 class="hero-title">MICA</h1>
+      <p class="hero-subtitle">Miatonia's Finest Automobiles & Racing Division</p>
+      <p class="hero-desc">Engineering excellence, dominating the track — born in the heart of Miatonia.</p>
+      <div class="hero-buttons">
+        <a href="#models" class="btn btn-primary">Explore Models</a>
+        <a href="#racing" class="btn btn-outline">View Racing</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse"><div class="mouse-dot"></div></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>About MICA</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text fade-in">
+          <h3>Built in Miatonia. Driven by Passion.</h3>
+          <p>MICA (Miatonia International Car Association) stands as the proudest automotive manufacturer of the Republic of Miatonia. From our headquarters in the capital city, we design, engineer, and produce vehicles that blend elegance with raw performance.</p>
+          <p>But we're more than just a car company — we're a racing institution. Our racing division competes in championships across the continent, pushing the limits of speed and technology with every lap.</p>
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-number" data-target="25">0</span>
+              <span class="stat-label">Years of Excellence</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="12">0</span>
+              <span class="stat-label">Racing Titles</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="8">0</span>
+              <span class="stat-label">Car Models</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image fade-in">
+          <img src="racing-hero.png" alt="MICA Racing" class="about-img" style="width:100%;border-radius:12px;border:1px solid var(--border);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Models -->
+  <section id="models" class="section models">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Our Models</h2>
+        <div class="divider"></div>
+        <p>From daily drivers to track monsters — every MICA is built with precision.</p>
+      </div>
+      <div class="models-grid">
+        <div class="model-card fade-in">
+          <div class="model-image">
+            <img src="aria.png" alt="MICA Aria" style="width:100%;display:block;aspect-ratio:300/180;object-fit:cover;background:#16213e;">
+          </div>
+          <div class="model-info">
+            <h3>MICA Aria</h3>
+            <p class="model-tag">Everyday Elegance</p>
+            <p class="model-desc">A sleek sedan built for Miatonia's roads. Smooth, efficient, and undeniably stylish.</p>
+            <ul class="model-specs">
+              <li>2.0L Turbo — 250 HP</li>
+              <li>0–100 km/h in 5.8s</li>
+              <li>FWD / AWD Options</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="model-card fade-in">
+          <div class="model-image">
+            <img src="forza.png" alt="MICA Forza" style="width:100%;display:block;aspect-ratio:300/180;object-fit:cover;background:#16213e;">
+          </div>
+          <div class="model-info">
+            <h3>MICA Forza</h3>
+            <p class="model-tag">The Beast</p>
+            <p class="model-desc">A high-performance coupe engineered to dominate both street and track. Raw power meets precision.</p>
+            <ul class="model-specs">
+              <li>3.5L V6 Twin-Turbo — 480 HP</li>
+              <li>0–100 km/h in 3.2s</li>
+              <li>RWD — Limited Slip Diff</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="model-card fade-in">
+          <div class="model-image">
+            <img src="terrain.png" alt="MICA Terrain" style="width:100%;display:block;aspect-ratio:300/180;object-fit:cover;background:#16213e;">
+          </div>
+          <div class="model-info">
+            <h3>MICA Terrain</h3>
+            <p class="model-tag">Conquer Any Road</p>
+            <p class="model-desc">A rugged SUV built for Miatonia's diverse terrain. Luxury meets off-road capability.</p>
+            <ul class="model-specs">
+              <li>3.0L Diesel — 300 HP</li>
+              <li>7-Seat Configuration</li>
+              <li>4x4 — Terrain Modes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Racing -->
+  <section id="racing" class="section racing">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>MICA Racing Division</h2>
+        <div class="divider"></div>
+        <p>Speed is in our DNA. MICA Racing competes at the highest levels of motorsport.</p>
+      </div>
+      <div class="racing-showcase fade-in">
+        <div class="racing-visual">
+          <svg viewBox="0 0 500 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="racing-svg">
+            <rect width="500" height="250" rx="12" fill="#1a1a2e" stroke="#e63946" stroke-width="2"/>
+            <path d="M0 200 Q100 180 200 200 Q300 150 400 180 L500 160 L500 250 L0 250 Z" fill="#2d2d44" opacity="0.5"/>
+            <path d="M100 190 Q150 120 200 100 Q250 50 350 100 Q380 80 420 110" stroke="#e63946" stroke-width="3" fill="none" stroke-dasharray="8 4" opacity="0.6"/>
+            <text x="250" y="100" text-anchor="middle" fill="#fff" font-size="28" font-weight="700" letter-spacing="6">RACING</text>
+            <text x="250" y="140" text-anchor="middle" fill="#e63946" font-size="14" font-weight="400" letter-spacing="8">DIVISION</text>
+            <text x="250" y="220" text-anchor="middle" fill="#fff" font-size="10" opacity="0.7">Miatonia Grand Racing Circuit</text>
+          </svg>
+        </div>
+      </div>
+      <div class="racing-grid">
+        <div class="racing-card fade-in">
+          <div class="racing-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="30" r="28" stroke="#e63946" stroke-width="2"/>
+              <path d="M20 35 Q30 15 40 35" stroke="#e63946" stroke-width="3" fill="none"/>
+              <circle cx="20" cy="35" r="4" fill="#e63946"/>
+              <circle cx="40" cy="35" r="4" fill="#e63946"/>
+            </svg>
+          </div>
+          <h3>MICA GT Championship</h3>
+          <p>Our flagship racing series featuring the MICA GT-R. Competing in the Miatonia Grand Touring Cup.</p>
+        </div>
+        <div class="racing-card fade-in">
+          <div class="racing-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="30" r="28" stroke="#e63946" stroke-width="2"/>
+              <rect x="20" y="15" width="20" height="25" rx="3" stroke="#e63946" stroke-width="2" fill="none"/>
+              <polygon points="25,15 30,8 35,15" stroke="#e63946" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <h3>Miatonia Rally Team</h3>
+          <p>Conquering the rugged Miatonian countryside. The MICA Terrain R rallies where others can't.</p>
+        </div>
+        <div class="racing-card fade-in">
+          <div class="racing-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="30" r="28" stroke="#e63946" stroke-width="2"/>
+              <path d="M15 40 L30 18 L45 40" stroke="#e63946" stroke-width="3" fill="none"/>
+              <rect x="25" y="25" width="10" height="15" rx="2" stroke="#e63946" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <h3>Endurance Cup</h3>
+          <p>Reliability meets speed. MICA competes in 12-hour endurance races across the region.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events" class="section events">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Upcoming Events</h2>
+        <div class="divider"></div>
+        <p>Experience the thrill of MICA Racing live.</p>
+      </div>
+      <div class="events-timeline">
+        <div class="event-item fade-in">
+          <div class="event-date">
+            <span class="event-day">15</span>
+            <span class="event-month">JUL</span>
+          </div>
+          <div class="event-info">
+            <h3>Miatonia Grand Prix</h3>
+            <p>Capital City Circuit — MICA GT-R vs the world's best.</p>
+            <span class="event-location">Miatonia Capital</span>
+          </div>
+        </div>
+        <div class="event-item fade-in">
+          <div class="event-date">
+            <span class="event-day">22</span>
+            <span class="event-month">AUG</span>
+          </div>
+          <div class="event-info">
+            <h3>MICA Forza Cup</h3>
+            <p>One-make race series featuring the MICA Forza. Open to all licensed drivers.</p>
+            <span class="event-location">Coastal Speedway</span>
+          </div>
+        </div>
+        <div class="event-item fade-in">
+          <div class="event-date">
+            <span class="event-day">10</span>
+            <span class="event-month">SEP</span>
+          </div>
+          <div class="event-info">
+            <h3>Rally Miatonia</h3>
+            <p>Off-road endurance rally across the Miatonian highlands. 500km of pure adrenaline.</p>
+            <span class="event-location">Northern Highlands</span>
+          </div>
+        </div>
+        <div class="event-item fade-in">
+          <div class="event-date">
+            <span class="event-day">05</span>
+            <span class="event-month">NOV</span>
+          </div>
+          <div class="event-info">
+            <h3>MICA Annual Showcase</h3>
+            <p>New model unveiling, racing season recap, and community meet.</p>
+            <span class="event-location">MICA HQ, Capital City</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta">
+    <div class="container">
+      <div class="cta-content fade-in">
+        <h2>Ready to Feel the Speed?</h2>
+        <p>Whether you want to own a MICA or join our racing community, the journey starts here.</p>
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Contact MICA</h2>
+        <div class="divider"></div>
+        <p>Reach out to our team.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <h3>MICA Headquarters</h3>
+          <p>MICA Tower, Victory Boulevard<br>Capital City, Miatonia</p>
+          <p>+90 312 555 MICA</p>
+          <p>contact@mica.mt</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter/X">𝕏</a>
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶</a>
+            <a href="#" class="social-link" aria-label="Discord">💬</a>
+          </div>
+        </div>
+        <form class="contact-form fade-in" id="contactForm">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <select required>
+            <option value="" disabled selected>Select Topic</option>
+            <option>Vehicle Inquiry</option>
+            <option>Racing Participation</option>
+            <option>Partnership</option>
+            <option>General</option>
+          </select>
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="logo.png" alt="MICA" class="footer-logo-img">
+          <span>MICA Automobiles & Racing</span>
+        </div>
+        <p class="footer-tag">Proudly built in the Republic of Miatonia</p>
+        <p class="footer-copy">&copy; 2026 MICA — Miatonia International Car Association. All rights reserved.</p>
+        <p class="footer-rp">This website is for roleplay purposes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
